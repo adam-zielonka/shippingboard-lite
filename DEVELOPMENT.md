@@ -13,6 +13,16 @@ Pull requests run validation without deploying. Pages deployment is restricted t
 the default branch. Dependabot checks compatible updates weekly; major updates
 are reviewed separately.
 
+## StackBlitz
+
+StackBlitz currently auto-selects pnpm 8.15.6, which rejects a workspace without
+`packages`, cannot read pnpm 12 lockfiles and does not meet this project's pnpm 12
+engine requirement. `pnpm-workspace.yaml` therefore lists
+the root package, and `.stackblitzrc` disables automatic installation and runs
+`npm install && npm run dev`, as supported by
+[StackBlitz project configuration](https://developer.stackblitz.com/platform/webcontainers/project-config).
+Local installs and CI keep using pnpm and the lockfile.
+
 ## Readability regression
 
 `scripts/check-readability.mjs` checks the built UI with an existing external
