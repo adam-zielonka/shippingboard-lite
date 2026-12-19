@@ -10,7 +10,7 @@
     "lint": "eslint './src/**/*.{js,jsx,ts,tsx}'"
   },
   "dependencies": {
-    "@blueprintjs/core": "^6.24.0",
+    "@blueprintjs/core": "^6.25.1",
     "mobx": "^6.16.1",
     "mobx-react-lite": "^4.1.1",
     "react": "^18.3.1",
@@ -18,15 +18,15 @@
     "sass": "^1.109.0"
   },
   "devDependencies": {
-    "@types/react": "^18.3.32",
+    "@types/react": "^18.3.33",
     "@types/react-dom": "^18.3.7",
-    "@typescript-eslint/eslint-plugin": "^8.75.0",
-    "@typescript-eslint/parser": "^8.75.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
     "@vitejs/plugin-react": "^6.3.1",
     "eslint": "^8.57.1",
     "eslint-plugin-react": "^7.37.5",
     "typescript": "^5.9.3",
-    "vite": "^8.4.2"
+    "vite": "^8.4.4"
   },
   "packageManager": "pnpm@12.14.0",
   "engines": {
